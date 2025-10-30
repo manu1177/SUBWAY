@@ -1,0 +1,200 @@
+body {
+    font-family: auto;
+    background-image: url(img/background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+
+#entete {
+    padding: 15px 35px;
+}
+
+
+#logo {
+    max-width: 400px;
+
+}
+
+input.monRadio {
+    margin-left: 3px !important;
+
+}
+
+
+#monTitre {
+    font-size: 45px;
+    color: #ffca08;
+    text-shadow: #009845 2px 2px 5px;
+}
+
+
+h3 {
+    font-size: 45px;
+    text-shadow: #009845 2px 2px 5px;
+}
+
+
+#surpriseMe,
+#enregistrer,
+#showFormulaire,
+#valider {
+    margin-bottom: 25px;
+    background-color: #009845;
+    border: 2px solid #ffca08;
+    border-radius: 15px;
+
+}
+
+.pointer {
+
+    cursor: pointer;
+}
+
+
+#showFormulaire {
+    padding: 10px 15px;
+    border-radius: 10px 0px;
+    margin: 50px 0px;
+}
+
+#valider {
+    color: white;
+    padding: 7px 10px;
+    border-radius: 10px 0px;
+    margin: 50px 0px;
+}
+
+#enregistrer,
+#surpriseMe {
+
+    border-radius: 10px 0px;
+}
+
+
+
+#votrerecette {
+    margin-top: 75px;
+}
+
+.cacher {
+    opacity: 0;
+    transition: all 0.9s;
+}
+
+.montrer {
+    opacity: 1;
+}
+
+h1,
+h2,
+h5,
+H3 {
+    font-family: auto;
+
+
+}
+
+.opacity-manu {
+    border-radius: 20px !important;
+    background-color: rgba(255, 255, 255, 0.75) !important;
+}
+
+a {
+    color: black;
+
+    text-decoration: none !important;
+}
+
+.footer {
+
+    border-radius: 20px;
+}
+
+
+#total {
+
+    color: blue;
+    font-size: 20px;
+    text-align: center;
+
+}
+
+#prix {
+
+    line-height: 0.9;
+    color: #ffca08;
+    text-shadow: #009845 2px 2px 5px;
+    font-size: 60px;
+    text-align: center;
+}
+
+
+.carousel {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+
+
+
+.carousel-track {
+    display: flex;
+}
+
+.carousel-slide {
+    min-width: 100%;
+}
+
+.carousel-button {
+    opacity: 50%;
+    position: absolute;
+    top: 30%;
+    background-color: #009845;
+    color: #ffca08;
+    border: none;
+    padding: 20px;
+    border-radius: 60px;
+    cursor: pointer;
+    transform: translateY(-50%);
+    z-index: 1;
+}
+
+.carousel-button.prev {
+    left: 10px;
+}
+
+.carousel-button.next {
+    right: 10px;
+}
+
+.visuallyhidden {
+    position: absolute;
+    /* Positionne l'élément en dehors du flux normal */
+    width: 1px;
+    /* Réduit la largeur à 1 pixel */
+    height: 1px;
+    /* Réduit la hauteur à 1 pixel */
+    margin: -1px;
+    /* Utilise une marge négative pour éviter l'espace supplémentaire */
+    padding: 0;
+    /* Aucune marge intérieure */
+    overflow: hidden;
+    /* Cache tout débordement */
+    clip: rect(0, 0, 0, 0);
+    /* Cache l'élément en le découpant */
+    border: 0;
+    /* Enlève toute bordure */
+}
+
+ul {
+    list-style-type: none;
+}
+
+.footer {
+    position: absolute;
+    top: 1000px;
+    left: 110px;
+}
